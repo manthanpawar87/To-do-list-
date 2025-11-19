@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #8f6f50;
+}
+
+.main-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.author-text{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.ta-wrapper {
+  background: #708197;
+  color: rgb(7, 0, 0);
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 0 7px 7px rgb(0 0 0 / 20%);
+  min-height: 300px;
+}
+
+.heading h1 {
+  text-align: center;
+  font-family: fantasy;
+  color: rgb(14, 9, 9);
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.input-wrapper {
+  margin-bottom: 20px;
+}
+.input-wrapper input {
+  outline: none;
+    border: 0;
+    background: rgba(0,0,0,0.3);
+    padding: 10px;
+    color: rgb(17, 2, 2);
+    width: 500px;
+}
+.input-wrapper button {
+  background: #b2162e;
+    color: rgb(234, 236, 236);
+    border: 0;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(207, 26, 26, 0.2);
+  padding-bottom: 10px;
+}
+.todo-item input {
+  background: transparent;
+  border: navajowhite;
+  color: rgb(28, 7, 7);
+  outline: none;
+}
+.todo-item i{
+  color: #0b0004;
+  background: transparent;
+  border: 1px solid;
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  margin-left: 5px;
+}
+.todo-item button:hover {
+  color: white; 
+  transition: 2s;
+}
+.done {
+  text-decoration: line-through;
+}
+.fa-x {
+  padding: 6px 8px !important;
+}
